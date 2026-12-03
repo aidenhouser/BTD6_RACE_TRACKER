@@ -6,10 +6,10 @@
         "start": 1795744800000,
         "end": 1796094000000
     },
-    "NEXT_RACE_NAME": "",
-    "NEXT_RACE_URL": "",
+    "NEXT_RACE_NAME": "Support-a-thon",
+    "NEXT_RACE_URL": "https://data.ninjakiwi.com/btd6/races/Support-a-thon_mx3i3d6q/leaderboard",
     "NEXT_RACE_WINDOW": {
-        "start": 0,
-        "end": 0
+        "start": 1796349600000,
+        "end": 1796698800000
     }
 }

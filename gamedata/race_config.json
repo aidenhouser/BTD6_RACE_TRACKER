@@ -1,15 +1,15 @@
 {
     "RACE_EVENT_URL": "https://data.ninjakiwi.com/btd6/races",
-    "CURRENT_RACE_NAME": "Tinker Targets",
-    "CURRENT_RACE_URL": "https://data.ninjakiwi.com/btd6/races/Tinker_Targets_mxgy7reu/leaderboard",
+    "CURRENT_RACE_NAME": "Air Racing",
+    "CURRENT_RACE_URL": "https://data.ninjakiwi.com/btd6/races/Air_Racing_mxirrvbx/leaderboard",
     "CURRENT_RACE_WINDOW": {
-        "start": 1796954400000,
-        "end": 1797303600000
-    },
-    "NEXT_RACE_NAME": "Air Racing",
-    "NEXT_RACE_URL": "https://data.ninjakiwi.com/btd6/races/Air_Racing_mxirrvbx/leaderboard",
-    "NEXT_RACE_WINDOW": {
         "start": 1797559200000,
         "end": 1797908400000
+    },
+    "NEXT_RACE_NAME": "Christmas Rush",
+    "NEXT_RACE_URL": "https://data.ninjakiwi.com/btd6/races/Christmas_Rush_mxirsqox/leaderboard",
+    "NEXT_RACE_WINDOW": {
+        "start": 1798164000000,
+        "end": 1798513200000
     }
 }

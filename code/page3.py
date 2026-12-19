@@ -37,40 +37,22 @@ st.title("Race Announcement Formatter (RAF)")
 df = pd.read_csv("race_history.csv")
 reversed_df = df[::-1]
 
-last_race5, last_race4, last_race3, last_race2, last_race1 = df['racetitle'].tail(5)
+n_recent_races = len(reversed_df)
+
+last_races = df['racetitle'].tail(n_recent_races).tolist()[::-1]
 
 # st.subheader("Main info")
 fetch_data = ""
 col1x, col2x, col3x, col4x = st.columns([9,10,50,35],vertical_alignment="top")
 
-# with col3x:
-#     # racetitle = st.selectbox("Race title:", racetitle, disabled=True)
-#     racetitle = st.selectbox("Race title:", (last_race1, last_race2, last_race3, last_race4))
-
-# if racetitle == last_race1:                    
-#     latest_race  = reversed_df.iloc[0]
-#     reversed_df  = df[::-1]        
-
-# elif racetitle == last_race2:                   # 2nd newest
-#     latest_race  = reversed_df.iloc[1]
-#     reversed_df  = df[::-2]
-
-# elif racetitle == last_race3:                   # 3rd newest
-#     latest_race  = reversed_df.iloc[2]
-#     reversed_df  = df[::-3]
-
-# elif racetitle == last_race4:                   # 4th newest
-#     latest_race  = reversed_df.iloc[3]
-#     reversed_df  = df[::-4]
 
 with col3x:
     racetitle = st.selectbox(
         "Race title:",
-        (last_race1, last_race2, last_race3, last_race4, last_race5)
+        last_races
     )
 
 # how many bottom rows to drop
-last_races = [last_race1, last_race2, last_race3, last_race4, last_race5]
 idx        = last_races.index(racetitle)      # 0‥3
 n_drop     = idx                              # 0..3
 
